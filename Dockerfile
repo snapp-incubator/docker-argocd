@@ -1,4 +1,4 @@
-ARG ARGOCD_VERSION="v3.6.6"
+ARG ARGOCD_VERSION="v3.6.7"
 
 # Patched argocd binary.
 #
