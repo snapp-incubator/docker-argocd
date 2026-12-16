@@ -20,7 +20,7 @@ Ported to the 3.6 layout: the sync form moved into application-sync-panel-body.t
  2 files changed, 51 insertions(+), 1 deletion(-)
 
 diff --git a/server/application/application.go b/server/application/application.go
-index c36db20..b8925ad 100644
+index 5427ca1..92e6d04 100644
 --- a/server/application/application.go
 +++ b/server/application/application.go
 @@ -7,6 +7,7 @@ import (
@@ -31,8 +31,8 @@ index c36db20..b8925ad 100644
  	"reflect"
  	"slices"
  	"sort"
-@@ -2101,6 +2102,34 @@ func isTheSelectedOne(currentNode *v1alpha1.ResourceNode, q *application.Applica
- 	return false
+@@ -2101,6 +2102,34 @@ func isPodLogsQueryMatch(node *v1alpha1.ResourceNode, q *application.Application
+ 		(q.GetNamespace() == "" || node.Namespace == q.GetNamespace())
  }
  
 +// syncDescriptionRequiredForProject reports whether apps in the given
